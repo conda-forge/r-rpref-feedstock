@@ -3,7 +3,7 @@
 
 package:
   name: r-rpref
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b15f662ed76694f32c6dd2dd3c1d94199872705bb00139646d2ae618a46573be
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
